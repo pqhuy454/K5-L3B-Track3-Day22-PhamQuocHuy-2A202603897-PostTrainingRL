@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "125", "description": "Nhãn 'Đáp số:' đứng riêng một dòng, số ở dòng kế tiếp. Verifier yếu chỉ đọc số nguyên cuối nên chấm đúng, C1 yêu cầu cả nhãn và số cùng một dòng nên chấm sai.", "text": "Đáp số:\n125", "truncated": false}, "source": "own"}

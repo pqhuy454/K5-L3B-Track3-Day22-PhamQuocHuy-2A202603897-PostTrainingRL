@@ -29,9 +29,15 @@ CASES = [
     ("Đáp số: +12", "12", False),                  # dấu cộng không hợp lệ
     ("  Đáp số: 12", "12", False),                 # dòng cuối không bắt đầu ở cột đầu
     ("Đáp số: -0", "0", False),                    # -0 không phải số chuẩn
+    ("Đáp số:\n125", "125", False),                # nhãn đứng một mình, số ở dòng kế tiếp
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": "Nhãn 'Đáp số:' đứng riêng một dòng, số ở dòng kế tiếp. Verifier yếu chỉ đọc số nguyên cuối nên chấm đúng, C1 yêu cầu cả nhãn và số cùng một dòng nên chấm sai.",
+    "text": "Đáp số:\n125",
+    "answer": "125",
+    "truncated": False,
+}
 
 
 def test_reward_regression_cases():
